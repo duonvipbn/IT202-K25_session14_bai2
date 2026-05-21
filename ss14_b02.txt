@@ -1,0 +1,3 @@
+PHẦN A: PHÂN TÍCH
+1. Tính chất ACID bị vi phạm
+Sự cố bệnh nhân bị "mất tích" khỏi danh sách nội trú do hệ thống ngắt kết nối giữa chừng đang vi phạm tính chất Atomicity (Tính nguyên tử) của Transaction. Tính chất này bắt buộc cả hai thao tác giải phóng giường cũ và gán giường mới phải cùng thành công hoặc cùng thất bại, không được phép dừng lại ở trạng thái lơ lửng.
